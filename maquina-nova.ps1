@@ -77,4 +77,5 @@ T "Proximos passos"
 "  1. gh auth login"
 "  2. gh repo clone <dono>/ark-claude `$env:USERPROFILE\ark-claude  e  <dono>/ark-jarvis"
 "  3. ark-claude\instalar-ferramentas.ps1  e  ark-jarvis\instalar.ps1 (fora do app Claude Desktop)"
+"  3b. ark-claude\parar-janelas.ps1 (para as abas de cmd que pipocam com o Claude Code)"
 if ($os.BuildNumber -lt 22000) { "  4. Windows 10: atualizar para o 11 pelo Assistente de Instalacao, se o hardware aceitar." }
